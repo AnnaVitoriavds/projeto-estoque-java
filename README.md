@@ -1,18 +1,90 @@
-## Getting Started
+# Sistema de Estoque para Mercado 🛒
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Um sistema completo de controle de estoque desenvolvido em **Java** com interface gráfica usando **Swing**, ideal para gerenciar produtos de um mercado.  
+Este projeto é perfeito para fins de aprendizado, portfólio ou demonstração de habilidades em programação orientada a objetos, manipulação de listas e interfaces gráficas.
 
-## Folder Structure
+---
 
-The workspace contains two folders by default, where:
+## 🔹 Funcionalidades
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- Cadastro de produtos
+- Visualização de produtos em tabela (JTable)
+- Remoção de produtos
+- Relatório do valor total do estoque
+- Interface gráfica moderna e intuitiva
+- Estrutura organizada para fácil manutenção e evolução
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+---
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## 💻 Estrutura do Projeto
+SISTEMAEESTOQUEMERCADO
+│
+├─ src
+│ ├─ App.java
+│ ├─ BancoDados.java
+│ ├─ Funcionario.java
+│ ├─ Main.java
+│ ├─ Produto.java
+│ ├─ TelaCadastro.java
+│ ├─ TelaCadastroFuncionario.java
+│ ├─ TelaDashboard.java
+│ ├─ TelaEstoque.java
+│ ├─ TelaFuncionarios.java
+│ ├─ TelaLogin.java
+│ ├─ TelaProdutos.java
+│ ├─ TelaRelatorio.java
+│ └─ Usuario.java
+├─ .vscode/
+├─ bin/
+├─ produtos.dat
+├─ funcionarios.dat
+├─ usuarios.dat
+└─ README.md
 
-## Dependency Management
+---
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## ⚙️ Tecnologias
+
+- Linguagem: **Java**
+- Interface: **Java Swing**
+- Conceitos aplicados:
+  - Programação orientada a objetos (POO)
+  - Estruturas de dados (ArrayList)
+  - Interfaces gráficas e eventos
+  - Persistência simples de dados (arquivos `.dat`)
+
+---
+
+## 📌 Como Executar
+
+1. Clone este repositório:
+
+```bash
+git clone https://github.com/AnnaVitoriavds/projeto-estoque-java.git
+
+Abra o projeto no VS Code ou outra IDE compatível com Java.
+
+Execute o Main.java ou App.java para iniciar o sistema.
+
+Navegue pelas telas e teste as funcionalidades:
+
+Cadastro de produtos
+
+Ver produtos cadastrados
+
+Relatório do estoque
+
+🚀 Próximos upgrades (futuros)
+
+Sistema de login de usuários
+
+Edição de produtos diretamente na tabela
+
+Dashboard com gráficos de estoque
+
+Integração com banco de dados real (SQLite ou MySQL)
+
+Anna Vitória Viana
+Portfolio
+ | LinkedIn
+ | GitHub
